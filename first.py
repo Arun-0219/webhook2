@@ -1,2 +1,2 @@
 print("aditya ")
-
+print(":")
